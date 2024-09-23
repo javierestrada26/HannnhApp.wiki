@@ -40,7 +40,8 @@ Este es un **demo en construcción**, y se seguirán añadiendo más funcionalid
 ## Descargar
 
 Con su cámara escaneé el siguiente codigo QR
-![1](https://github.com/user-attachments/assets/4f737cbc-024b-425f-ad7c-35bb7976fe24)
+![QR APP](https://github.com/user-attachments/assets/342f5af6-75c7-4a45-99fc-f88ec30d63de)
+
 
 
 A continuación, haga clic en el botón que dice **instalar**
